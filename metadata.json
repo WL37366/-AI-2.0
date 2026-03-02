@@ -1,0 +1,5 @@
+{
+  "name": "Remix: PhotoCull AI",
+  "description": "Intelligent photo screening tool for photographers. Automatically detects and filters waste photos based on blur, exposure, and composition.",
+  "requestFramePermissions": []
+}
